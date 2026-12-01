@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Gavel 视口诊断</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #111014; color: #f5f2ff; font-family: system-ui, sans-serif; }
+  body { display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box; }
+  .card { width: min(900px, 100%); border: 1px solid #3b3747; border-radius: 14px; background: #1a1821; padding: 18px 20px; }
+  h1 { margin: 0 0 10px; font-size: 18px; }
+  .hint { margin: 0 0 14px; color: #9b96aa; font-size: 12px; line-height: 1.5; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; font-size: 14px; }
+  .grid div { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid #312d3c; }
+  .grid span { color: #9b96aa; }
+  .grid b { font-family: ui-monospace, monospace; color: #ffc94d; }
+  .safe { margin-top: 12px; color: #9b96aa; font-size: 12px; }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Gavel 视口诊断</h1>
+    <p class="hint">横屏全屏打开本页并截图发给开发即可。请保持和游戏时相同的 Via 全屏 / 地址栏状态。</p>
+    <div class="grid">
+      <div><span>innerWidth × innerHeight</span><b id="inner">—</b></div>
+      <div><span>devicePixelRatio</span><b id="dpr">—</b></div>
+      <div><span>screen.width × screen.height</span><b id="screen">—</b></div>
+      <div><span>screen.availWidth × availHeight</span><b id="avail">—</b></div>
+      <div><span>visualViewport</span><b id="visual">—</b></div>
+      <div><span>orientation</span><b id="orientation">—</b></div>
+      <div><span>CSS 视口（估算）</span><b id="cssViewport">—</b></div>
+      <div><span>safe-area top / bottom</span><b id="safe">—</b></div>
+    </div>
+    <p class="safe" id="ua">—</p>
+  </div>
+<script>
+  function readSafeArea() {
+    const probe = document.createElement('div')
+    probe.style.cssText = 'position:fixed;inset:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);visibility:hidden;pointer-events:none'
+    document.body.appendChild(probe)
+    const cs = getComputedStyle(probe)
+    const value = `${cs.paddingTop} / ${cs.paddingBottom}`
+    probe.remove()
+    return value
+  }
+  function update() {
+    document.getElementById('inner').textContent = `${innerWidth} × ${innerHeight}`
+    document.getElementById('dpr').textContent = String(devicePixelRatio)
+    document.getElementById('screen').textContent = `${screen.width} × ${screen.height}`
+    document.getElementById('avail').textContent = `${screen.availWidth} × ${screen.availHeight}`
+    document.getElementById('visual').textContent = visualViewport
+      ? `${visualViewport.width.toFixed(1)} × ${visualViewport.height.toFixed(1)} @${visualViewport.scale}`
+      : '—'
+    document.getElementById('orientation').textContent = `${matchMedia('(orientation: landscape)').matches ? 'landscape' : 'portrait'} · ${screen.orientation?.type || '—'}`
+    document.getElementById('cssViewport').textContent = `${Math.round(screen.width / devicePixelRatio)} × ${Math.round(screen.height / devicePixelRatio)}`
+    document.getElementById('safe').textContent = readSafeArea()
+    document.getElementById('ua').textContent = navigator.userAgent
+  }
+  update()
+  addEventListener('resize', update)
+  visualViewport?.addEventListener('resize', update)
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://pmq.cavingou.top/app/gavel-1.0.1.apk",
+  "notes": "修复系统导航栏遮挡，并修正登录页在横屏小屏上的按钮裁切。"
+}

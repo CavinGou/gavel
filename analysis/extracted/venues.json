@@ -1,0 +1,1183 @@
+{
+ "shell": {
+  "venue": "shell",
+  "name": "海贝场",
+  "tier": "低级场",
+  "games": 360,
+  "recordAvgValue": 193659,
+  "recordAvgCells": 64.7,
+  "recordPerColor": {
+   "white": {
+    "avg": 198,
+    "median": 110,
+    "count": 948
+   },
+   "green": {
+    "avg": 1024,
+    "median": 610,
+    "count": 1021
+   },
+   "blue": {
+    "avg": 2106,
+    "median": 1815,
+    "count": 1720
+   },
+   "purple": {
+    "avg": 5719,
+    "median": 4484,
+    "count": 3031
+   },
+   "gold": {
+    "avg": 20689,
+    "median": 15309,
+    "count": 1133
+   },
+   "red": {
+    "avg": 99541,
+    "median": 76008,
+    "count": 222
+   }
+  },
+  "recordOverallRatio": {
+   "white": {
+    "pct": 11.74,
+    "count": 948
+   },
+   "green": {
+    "pct": 12.64,
+    "count": 1021
+   },
+   "blue": {
+    "pct": 21.3,
+    "count": 1720
+   },
+   "purple": {
+    "pct": 37.54,
+    "count": 3031
+   },
+   "gold": {
+    "pct": 14.03,
+    "count": 1133
+   },
+   "red": {
+    "pct": 2.75,
+    "count": 222
+   }
+  },
+  "validGames": 360,
+  "avgItems": 22.43,
+  "avgCells": 64.73,
+  "avgValue": 193659,
+  "itemsRange": [
+   10,
+   45
+  ],
+  "itemsPercentiles": {
+   "5": 13,
+   "10": 15,
+   "25": 18,
+   "50": 22,
+   "75": 26,
+   "90": 31,
+   "95": 35
+  },
+  "cellsRange": [
+   32,
+   125
+  ],
+  "cellsPercentiles": {
+   "5": 38,
+   "10": 42,
+   "25": 53,
+   "50": 65,
+   "75": 74,
+   "90": 90,
+   "95": 99
+  },
+  "qualityRatios": {
+   "white": 0.1174,
+   "green": 0.1264,
+   "blue": 0.213,
+   "purple": 0.3754,
+   "gold": 0.1403,
+   "red": 0.0275,
+   "red_special": 0.0
+  },
+  "boxTypes": {
+   "无名包裹": {
+    "games": 87,
+    "weight": 0.2417,
+    "avgItems": 22.84,
+    "avgCells": 67.51,
+    "avgValue": 228210,
+    "colorRatios": {
+     "white": 0.1087,
+     "green": 0.1324,
+     "blue": 0.1928,
+     "purple": 0.379,
+     "gold": 0.155,
+     "red": 0.0322
+    },
+    "specialRules": {},
+    "doublingGames": 9,
+    "shiningGames": 0
+   },
+   "完整的包裹": {
+    "games": 95,
+    "weight": 0.2639,
+    "avgItems": 21.65,
+    "avgCells": 61.59,
+    "avgValue": 181958,
+    "colorRatios": {
+     "white": 0.1269,
+     "green": 0.1138,
+     "blue": 0.2168,
+     "purple": 0.3704,
+     "gold": 0.1454,
+     "red": 0.0267
+    },
+    "specialRules": {},
+    "doublingGames": 6,
+    "shiningGames": 0
+   },
+   "浸水的包裹": {
+    "games": 93,
+    "weight": 0.2583,
+    "avgItems": 22.1,
+    "avgCells": 64.31,
+    "avgValue": 183051,
+    "colorRatios": {
+     "white": 0.1129,
+     "green": 0.1236,
+     "blue": 0.2165,
+     "purple": 0.3859,
+     "gold": 0.1343,
+     "red": 0.0268
+    },
+    "specialRules": {},
+    "doublingGames": 14,
+    "shiningGames": 0
+   },
+   "破损的包裹": {
+    "games": 85,
+    "weight": 0.2361,
+    "avgItems": 23.25,
+    "avgCells": 65.87,
+    "avgValue": 182980,
+    "colorRatios": {
+     "white": 0.121,
+     "green": 0.1366,
+     "blue": 0.2257,
+     "purple": 0.3659,
+     "gold": 0.1265,
+     "red": 0.0243
+    },
+    "specialRules": {},
+    "doublingGames": 7,
+    "shiningGames": 0
+   }
+  },
+  "boxTypeDistribution": {
+   "无名包裹": 0.2417,
+   "完整的包裹": 0.2639,
+   "浸水的包裹": 0.2583,
+   "破损的包裹": 0.2361
+  },
+  "specialRules": {},
+  "doublingGames": {
+   "purple": 29,
+   "gold": 7,
+   "none": 324,
+   "unknown": 0
+  },
+  "shiningGames": {
+   "yes": 0,
+   "no": 360,
+   "unknown": 0
+  },
+  "clueKinds": {
+   "color_count": 97,
+   "color_cells": 81,
+   "random_full": 58,
+   "color_avg_value": 98,
+   "random_quality": 83,
+   "random_outline": 31,
+   "purple_gold_red_count": 1,
+   "other": 4
+  },
+  "clueCounts": {
+   "1": 222,
+   "2": 111,
+   "0": 24,
+   "3": 3
+  },
+  "itemCountDistribution": {
+   "10": 1,
+   "11": 5,
+   "12": 9,
+   "13": 6,
+   "14": 15,
+   "15": 14,
+   "16": 17,
+   "17": 23,
+   "18": 26,
+   "19": 18,
+   "20": 15,
+   "21": 23,
+   "22": 20,
+   "23": 22,
+   "24": 20,
+   "25": 26,
+   "26": 16,
+   "27": 13,
+   "28": 7,
+   "29": 6,
+   "30": 12,
+   "31": 11,
+   "32": 9,
+   "33": 4,
+   "34": 3,
+   "35": 6,
+   "36": 4,
+   "37": 2,
+   "38": 1,
+   "39": 2,
+   "40": 1,
+   "41": 1,
+   "42": 1,
+   "45": 1
+  },
+  "clueParamSamples": {
+   "color_count": {
+    "3": 15,
+    "6": 14,
+    "2": 13,
+    "5": 13,
+    "4": 10,
+    "7": 10,
+    "1": 5,
+    "12": 3,
+    "13": 2,
+    "0": 2,
+    "8": 2,
+    "9": 2,
+    "10": 1,
+    "17": 1,
+    "11": 1,
+    "22": 1,
+    "14": 1,
+    "18": 1
+   },
+   "color_cells": {
+    "18": 5,
+    "28": 4,
+    "26": 4,
+    "16": 4,
+    "10": 3,
+    "17": 3,
+    "13": 3,
+    "19": 3,
+    "9": 3,
+    "7": 3,
+    "8": 3,
+    "0": 3,
+    "15": 3,
+    "39": 2,
+    "21": 2,
+    "22": 2,
+    "20": 2,
+    "33": 2,
+    "12": 2,
+    "4": 2
+   },
+   "random_full": {
+    "2": 33,
+    "3": 25
+   },
+   "color_avg_value": {
+    "3917": 1,
+    "13818": 1,
+    "30211": 1,
+    "7384": 1,
+    "6862": 1,
+    "2224": 1,
+    "22786": 1,
+    "14967": 1,
+    "23507": 1,
+    "4031": 1,
+    "2316": 1,
+    "17930": 1,
+    "29303": 1,
+    "4733": 1,
+    "6732": 1,
+    "22062": 1,
+    "3050": 1,
+    "5595": 1,
+    "2150": 1,
+    "5087": 1
+   },
+   "random_quality": {
+    "6": 32,
+    "4": 27,
+    "2": 24
+   },
+   "random_outline": {
+    "4": 31
+   },
+   "purple_gold_red_count": {
+    "8": 1
+   }
+  }
+ },
+ "coral": {
+  "venue": "coral",
+  "name": "珊瑚场",
+  "tier": "中级场",
+  "games": 364,
+  "recordAvgValue": 821344,
+  "recordAvgCells": 96.9,
+  "recordPerColor": {
+   "white": {
+    "avg": 177,
+    "median": 110,
+    "count": 1083
+   },
+   "green": {
+    "avg": 1004,
+    "median": 813,
+    "count": 1407
+   },
+   "blue": {
+    "avg": 2274,
+    "median": 1682,
+    "count": 2239
+   },
+   "purple": {
+    "avg": 6300,
+    "median": 3675,
+    "count": 2747
+   },
+   "gold": {
+    "avg": 55066,
+    "median": 30211,
+    "count": 1981
+   },
+   "red": {
+    "avg": 197718,
+    "median": 119211,
+    "count": 624
+   }
+  },
+  "recordOverallRatio": {
+   "white": {
+    "pct": 10.74,
+    "count": 1083
+   },
+   "green": {
+    "pct": 13.95,
+    "count": 1407
+   },
+   "blue": {
+    "pct": 22.2,
+    "count": 2239
+   },
+   "purple": {
+    "pct": 27.24,
+    "count": 2747
+   },
+   "gold": {
+    "pct": 19.64,
+    "count": 1981
+   },
+   "red": {
+    "pct": 6.22,
+    "count": 627
+   }
+  },
+  "validGames": 364,
+  "avgItems": 27.7,
+  "avgCells": 96.92,
+  "avgValue": 821344,
+  "itemsRange": [
+   13,
+   57
+  ],
+  "itemsPercentiles": {
+   "5": 16,
+   "10": 17,
+   "25": 21,
+   "50": 27,
+   "75": 33,
+   "90": 38,
+   "95": 43
+  },
+  "cellsRange": [
+   53,
+   194
+  ],
+  "cellsPercentiles": {
+   "5": 60,
+   "10": 65,
+   "25": 74,
+   "50": 93,
+   "75": 116,
+   "90": 134,
+   "95": 143
+  },
+  "qualityRatios": {
+   "white": 0.1074,
+   "green": 0.1395,
+   "blue": 0.222,
+   "purple": 0.2724,
+   "gold": 0.1964,
+   "red": 0.0619,
+   "red_special": 0.0003
+  },
+  "boxTypes": {
+   "实木宝箱": {
+    "games": 66,
+    "weight": 0.1813,
+    "avgItems": 27.48,
+    "avgCells": 99.36,
+    "avgValue": 978219,
+    "colorRatios": {
+     "white": 0.113,
+     "green": 0.1406,
+     "blue": 0.215,
+     "purple": 0.2657,
+     "gold": 0.1974,
+     "red": 0.0678,
+     "red_special": 0.0006
+    },
+    "specialRules": {
+     "天黑了": 5
+    },
+    "doublingGames": 5,
+    "shiningGames": 0
+   },
+   "皮制宝箱": {
+    "games": 64,
+    "weight": 0.1758,
+    "avgItems": 27.77,
+    "avgCells": 94.05,
+    "avgValue": 755098,
+    "colorRatios": {
+     "white": 0.1035,
+     "green": 0.1519,
+     "blue": 0.2026,
+     "purple": 0.2802,
+     "gold": 0.2015,
+     "red": 0.0597,
+     "red_special": 0.0006
+    },
+    "specialRules": {
+     "天黑了": 8
+    },
+    "doublingGames": 0,
+    "shiningGames": 0
+   },
+   "美食宝箱": {
+    "games": 45,
+    "weight": 0.1236,
+    "avgItems": 28.02,
+    "avgCells": 100.8,
+    "avgValue": 725632,
+    "colorRatios": {
+     "white": 0.1197,
+     "green": 0.1301,
+     "blue": 0.2205,
+     "purple": 0.2736,
+     "gold": 0.1935,
+     "red": 0.0626
+    },
+    "specialRules": {
+     "天黑了": 5
+    },
+    "doublingGames": 5,
+    "shiningGames": 1
+   },
+   "机械宝箱": {
+    "games": 58,
+    "weight": 0.1593,
+    "avgItems": 27.03,
+    "avgCells": 97.34,
+    "avgValue": 1017119,
+    "colorRatios": {
+     "white": 0.102,
+     "green": 0.132,
+     "blue": 0.22,
+     "purple": 0.28,
+     "gold": 0.2009,
+     "red": 0.0644,
+     "red_special": 0.0006
+    },
+    "specialRules": {
+     "天黑了": 6
+    },
+    "doublingGames": 7,
+    "shiningGames": 0
+   },
+   "螺钿宝箱": {
+    "games": 66,
+    "weight": 0.1813,
+    "avgItems": 27.56,
+    "avgCells": 96.55,
+    "avgValue": 690995,
+    "colorRatios": {
+     "white": 0.1083,
+     "green": 0.1391,
+     "blue": 0.2386,
+     "purple": 0.2672,
+     "gold": 0.1908,
+     "red": 0.0561
+    },
+    "specialRules": {
+     "天黑了": 6
+    },
+    "doublingGames": 6,
+    "shiningGames": 0
+   },
+   "琉璃宝箱": {
+    "games": 65,
+    "weight": 0.1786,
+    "avgItems": 28.38,
+    "avgCells": 94.58,
+    "avgValue": 751206,
+    "colorRatios": {
+     "white": 0.1008,
+     "green": 0.1398,
+     "blue": 0.2341,
+     "purple": 0.2694,
+     "gold": 0.1946,
+     "red": 0.0612
+    },
+    "specialRules": {
+     "天黑了": 4
+    },
+    "doublingGames": 4,
+    "shiningGames": 0
+   }
+  },
+  "boxTypeDistribution": {
+   "实木宝箱": 0.1813,
+   "皮制宝箱": 0.1758,
+   "美食宝箱": 0.1236,
+   "机械宝箱": 0.1593,
+   "螺钿宝箱": 0.1813,
+   "琉璃宝箱": 0.1786
+  },
+  "specialRules": {
+   "天黑了": 34
+  },
+  "doublingGames": {
+   "purple": 19,
+   "gold": 8,
+   "none": 337,
+   "unknown": 0
+  },
+  "shiningGames": {
+   "yes": 1,
+   "no": 363,
+   "unknown": 0
+  },
+  "clueKinds": {
+   "color_cells": 85,
+   "color_count": 113,
+   "color_avg_value": 70,
+   "random_outline": 59,
+   "other": 2,
+   "random_full": 75,
+   "random_quality": 81,
+   "purple_gold_red_count": 8
+  },
+  "clueCounts": {
+   "0": 47,
+   "2": 145,
+   "1": 161,
+   "3": 2,
+   "4": 9
+  },
+  "itemCountDistribution": {
+   "13": 3,
+   "14": 2,
+   "15": 5,
+   "16": 15,
+   "17": 13,
+   "18": 8,
+   "19": 20,
+   "20": 8,
+   "21": 20,
+   "22": 17,
+   "23": 17,
+   "24": 13,
+   "25": 16,
+   "26": 18,
+   "27": 16,
+   "28": 18,
+   "29": 12,
+   "30": 15,
+   "31": 19,
+   "32": 17,
+   "33": 10,
+   "34": 13,
+   "35": 14,
+   "36": 11,
+   "37": 2,
+   "38": 10,
+   "39": 3,
+   "40": 3,
+   "41": 2,
+   "42": 3,
+   "43": 3,
+   "44": 3,
+   "45": 1,
+   "46": 4,
+   "48": 2,
+   "49": 1,
+   "50": 1,
+   "51": 1,
+   "52": 1,
+   "54": 2,
+   "55": 1,
+   "57": 1
+  },
+  "clueParamSamples": {
+   "color_cells": {
+    "8": 4,
+    "10": 4,
+    "22": 4,
+    "15": 4,
+    "48": 4,
+    "27": 4,
+    "13": 3,
+    "23": 3,
+    "42": 3,
+    "29": 3,
+    "14": 3,
+    "25": 2,
+    "46": 2,
+    "5": 2,
+    "30": 2,
+    "2": 2,
+    "6": 2,
+    "26": 2,
+    "52": 2,
+    "20": 2
+   },
+   "color_count": {
+    "5": 21,
+    "4": 16,
+    "3": 13,
+    "6": 11,
+    "7": 10,
+    "8": 9,
+    "2": 7,
+    "1": 5,
+    "11": 5,
+    "9": 5,
+    "10": 4,
+    "13": 2,
+    "12": 2,
+    "0": 1,
+    "14": 1,
+    "15": 1
+   },
+   "color_avg_value": {
+    "2122": 1,
+    "4374": 1,
+    "6397": 1,
+    "3849": 1,
+    "110403": 1,
+    "1116": 1,
+    "14330": 1,
+    "4320": 1,
+    "6620": 1,
+    "6958": 1,
+    "1944": 1,
+    "5621": 1,
+    "2126": 1,
+    "6847": 1,
+    "7308": 1,
+    "41832": 1,
+    "7033": 1,
+    "53853": 1,
+    "1940": 1,
+    "11622": 1
+   },
+   "random_outline": {
+    "4": 27,
+    "6": 23,
+    "8": 9
+   },
+   "random_full": {
+    "2": 27,
+    "3": 25,
+    "5": 23
+   },
+   "random_quality": {
+    "2": 33,
+    "6": 26,
+    "4": 22
+   },
+   "purple_gold_red_count": {
+    "19": 1,
+    "18": 1,
+    "8": 1,
+    "10": 1,
+    "25": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1
+   }
+  }
+ },
+ "pearl": {
+  "venue": "pearl",
+  "name": "真珠场",
+  "tier": "高级场",
+  "games": 1501,
+  "recordAvgValue": 1674998,
+  "recordAvgCells": 128.4,
+  "recordPerColor": {
+   "white": {
+    "avg": 182,
+    "median": 101,
+    "count": 4480
+   },
+   "green": {
+    "avg": 1024,
+    "median": 610,
+    "count": 6936
+   },
+   "blue": {
+    "avg": 2253,
+    "median": 1682,
+    "count": 10224
+   },
+   "purple": {
+    "avg": 6214,
+    "median": 3667,
+    "count": 13039
+   },
+   "gold": {
+    "avg": 56144,
+    "median": 30211,
+    "count": 11002
+   },
+   "red": {
+    "avg": 222404,
+    "median": 119211,
+    "count": 6146
+   }
+  },
+  "recordOverallRatio": {
+   "white": {
+    "pct": 8.64,
+    "count": 4483
+   },
+   "green": {
+    "pct": 13.38,
+    "count": 6936
+   },
+   "blue": {
+    "pct": 19.72,
+    "count": 10224
+   },
+   "purple": {
+    "pct": 25.15,
+    "count": 13040
+   },
+   "gold": {
+    "pct": 21.22,
+    "count": 11002
+   },
+   "red": {
+    "pct": 11.9,
+    "count": 6172
+   }
+  },
+  "validGames": 1495,
+  "avgItems": 34.68,
+  "avgCells": 128.91,
+  "avgValue": 1681720,
+  "itemsRange": [
+   16,
+   66
+  ],
+  "itemsPercentiles": {
+   "5": 22,
+   "10": 24,
+   "25": 28,
+   "50": 34,
+   "75": 40,
+   "90": 47,
+   "95": 51
+  },
+  "cellsRange": [
+   71,
+   215
+  ],
+  "cellsPercentiles": {
+   "5": 84,
+   "10": 90,
+   "25": 106,
+   "50": 126,
+   "75": 149,
+   "90": 172,
+   "95": 182
+  },
+  "qualityRatios": {
+   "white": 0.0864,
+   "green": 0.1338,
+   "blue": 0.1972,
+   "purple": 0.2515,
+   "gold": 0.2122,
+   "red": 0.1185,
+   "red_special": 0.0005
+  },
+  "boxTypes": {
+   "精工的保险箱": {
+    "games": 229,
+    "weight": 0.1532,
+    "avgItems": 34.55,
+    "avgCells": 127.36,
+    "avgValue": 1627115,
+    "colorRatios": {
+     "white": 0.0848,
+     "green": 0.1293,
+     "blue": 0.2027,
+     "purple": 0.2549,
+     "gold": 0.2097,
+     "red": 0.1183,
+     "red_special": 0.0003
+    },
+    "specialRules": {
+     "天黑了": 25
+    },
+    "doublingGames": 14,
+    "shiningGames": 0
+   },
+   "古典的保险箱": {
+    "games": 241,
+    "weight": 0.1612,
+    "avgItems": 34.42,
+    "avgCells": 126.56,
+    "avgValue": 1745130,
+    "colorRatios": {
+     "white": 0.0815,
+     "green": 0.1333,
+     "blue": 0.1905,
+     "purple": 0.2541,
+     "gold": 0.2233,
+     "red": 0.1167,
+     "red_special": 0.0006
+    },
+    "specialRules": {
+     "天黑了": 30
+    },
+    "doublingGames": 18,
+    "shiningGames": 2
+   },
+   "锈蚀的保险箱": {
+    "games": 250,
+    "weight": 0.1672,
+    "avgItems": 34.85,
+    "avgCells": 131.26,
+    "avgValue": 1786859,
+    "colorRatios": {
+     "white": 0.0849,
+     "green": 0.133,
+     "blue": 0.2019,
+     "purple": 0.2468,
+     "gold": 0.209,
+     "red": 0.1238,
+     "red_special": 0.0006
+    },
+    "specialRules": {
+     "天黑了": 32
+    },
+    "doublingGames": 15,
+    "shiningGames": 0
+   },
+   "璀璨的保险箱": {
+    "games": 238,
+    "weight": 0.1592,
+    "avgItems": 34.79,
+    "avgCells": 128.75,
+    "avgValue": 1361988,
+    "colorRatios": {
+     "white": 0.0935,
+     "green": 0.1378,
+     "blue": 0.1946,
+     "purple": 0.2505,
+     "gold": 0.2085,
+     "red": 0.115,
+     "red_special": 0.0001
+    },
+    "specialRules": {
+     "天黑了": 40
+    },
+    "doublingGames": 13,
+    "shiningGames": 1
+   },
+   "奇趣的保险箱": {
+    "games": 230,
+    "weight": 0.1538,
+    "avgItems": 34.74,
+    "avgCells": 129.08,
+    "avgValue": 1557164,
+    "colorRatios": {
+     "white": 0.087,
+     "green": 0.1382,
+     "blue": 0.1977,
+     "purple": 0.2566,
+     "gold": 0.2051,
+     "red": 0.1149,
+     "red_special": 0.0005
+    },
+    "specialRules": {
+     "天黑了": 27
+    },
+    "doublingGames": 8,
+    "shiningGames": 2
+   },
+   "完整的保险箱": {
+    "games": 224,
+    "weight": 0.1498,
+    "avgItems": 34.78,
+    "avgCells": 129.86,
+    "avgValue": 2005686,
+    "colorRatios": {
+     "white": 0.0858,
+     "green": 0.1311,
+     "blue": 0.1949,
+     "purple": 0.2506,
+     "gold": 0.2163,
+     "red": 0.1205,
+     "red_special": 0.0009
+    },
+    "specialRules": {
+     "天黑了": 29
+    },
+    "doublingGames": 12,
+    "shiningGames": 0
+   },
+   "（未选择）": {
+    "games": 83,
+    "weight": 0.0555,
+    "avgItems": 34.63,
+    "avgCells": 130.4,
+    "avgValue": 1719234,
+    "colorRatios": {
+     "white": 0.0891,
+     "green": 0.1329,
+     "blue": 0.199,
+     "purple": 0.2394,
+     "gold": 0.2157,
+     "red": 0.1232,
+     "red_special": 0.0007
+    },
+    "specialRules": {},
+    "doublingGames": 0,
+    "shiningGames": 0
+   }
+  },
+  "boxTypeDistribution": {
+   "精工的保险箱": 0.1532,
+   "古典的保险箱": 0.1612,
+   "锈蚀的保险箱": 0.1672,
+   "璀璨的保险箱": 0.1592,
+   "奇趣的保险箱": 0.1539,
+   "完整的保险箱": 0.1499,
+   "（未选择）": 0.0553
+  },
+  "specialRules": {
+   "天黑了": 183
+  },
+  "doublingGames": {
+   "purple": 49,
+   "gold": 31,
+   "none": 1216,
+   "unknown": 199
+  },
+  "shiningGames": {
+   "yes": 5,
+   "no": 1294,
+   "unknown": 196
+  },
+  "clueKinds": {
+   "color_avg_value": 251,
+   "random_quality": 245,
+   "color_cells": 242,
+   "random_outline": 261,
+   "random_full": 242,
+   "purple_gold_red_count": 41,
+   "other": 8,
+   "color_count": 196
+  },
+  "clueCounts": {
+   "2": 457,
+   "1": 384,
+   "0": 607,
+   "3": 24,
+   "4": 29
+  },
+  "itemCountDistribution": {
+   "16": 1,
+   "17": 5,
+   "18": 7,
+   "19": 15,
+   "20": 14,
+   "21": 24,
+   "22": 34,
+   "23": 28,
+   "24": 43,
+   "25": 50,
+   "26": 65,
+   "27": 45,
+   "28": 61,
+   "29": 52,
+   "30": 78,
+   "31": 72,
+   "32": 65,
+   "33": 80,
+   "34": 60,
+   "35": 66,
+   "36": 69,
+   "37": 57,
+   "38": 48,
+   "39": 44,
+   "40": 60,
+   "41": 37,
+   "42": 36,
+   "43": 24,
+   "44": 32,
+   "45": 39,
+   "46": 30,
+   "47": 26,
+   "48": 16,
+   "49": 16,
+   "50": 17,
+   "51": 11,
+   "52": 12,
+   "53": 12,
+   "54": 6,
+   "55": 10,
+   "56": 3,
+   "57": 7,
+   "58": 5,
+   "59": 3,
+   "60": 2,
+   "62": 1,
+   "63": 3,
+   "64": 2,
+   "65": 1,
+   "66": 1
+  },
+  "clueParamSamples": {
+   "color_avg_value": {
+    "1490": 2,
+    "2509": 2,
+    "8330": 2,
+    "51613": 1,
+    "2255": 1,
+    "34422": 1,
+    "2570": 1,
+    "2132": 1,
+    "6500": 1,
+    "1819": 1,
+    "43058": 1,
+    "3393": 1,
+    "96035": 1,
+    "2047": 1,
+    "6301": 1,
+    "2446": 1,
+    "113029": 1,
+    "1229": 1,
+    "39690": 1,
+    "41796": 1
+   },
+   "random_quality": {
+    "4": 91,
+    "2": 81,
+    "6": 73
+   },
+   "color_cells": {
+    "20": 10,
+    "30": 9,
+    "21": 7,
+    "19": 7,
+    "46": 6,
+    "14": 6,
+    "26": 6,
+    "8": 6,
+    "28": 6,
+    "24": 6,
+    "7": 6,
+    "29": 5,
+    "15": 5,
+    "35": 5,
+    "9": 5,
+    "4": 5,
+    "39": 5,
+    "44": 5,
+    "18": 5,
+    "10": 5
+   },
+   "random_outline": {
+    "6": 96,
+    "8": 89,
+    "4": 76
+   },
+   "random_full": {
+    "2": 96,
+    "5": 73,
+    "3": 73
+   },
+   "purple_gold_red_count": {
+    "20": 4,
+    "23": 4,
+    "17": 3,
+    "22": 3,
+    "21": 3,
+    "11": 2,
+    "33": 2,
+    "9": 2,
+    "13": 2,
+    "18": 2,
+    "10": 2,
+    "29": 2,
+    "19": 2,
+    "1862": 1,
+    "6": 1,
+    "26": 1,
+    "12": 1,
+    "27": 1,
+    "15": 1,
+    "39": 1
+   },
+   "color_count": {
+    "7": 25,
+    "8": 23,
+    "5": 20,
+    "10": 19,
+    "6": 18,
+    "9": 17,
+    "11": 15,
+    "4": 11,
+    "13": 8,
+    "12": 8,
+    "2": 7,
+    "16": 7,
+    "3": 6,
+    "15": 5,
+    "20": 2,
+    "1": 1,
+    "17": 1,
+    "18": 1,
+    "19": 1,
+    "14": 1
+   }
+  }
+ }
+}

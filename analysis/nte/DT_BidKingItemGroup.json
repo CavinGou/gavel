@@ -1,0 +1,472 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_BidKingItemGroup",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/BidKing/DT_BidKingItemGroup",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'BidKingItemGroupConfigData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "Package_white_01": {
+        "GroupId": "Package_white_01",
+        "Price": 2000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_White_01_Name",
+          "SourceString": "初级泛用仪器组",
+          "LocalizedString": "初级泛用仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_White_01_Desc",
+          "SourceString": "便宜好用的仪器组，很适合新手使用。",
+          "LocalizedString": "便宜好用的仪器组，很适合新手使用。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel1.YH_UI_Auction_package_panel1",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_Rarity_1",
+          "Item_OutLine_1",
+          "Item_Inspection_1"
+        ]
+      },
+      "Package_white_02": {
+        "GroupId": "Package_white_02",
+        "Price": 2000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_White_02_Name",
+          "SourceString": "初级数据仪器组",
+          "LocalizedString": "初级数据仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_White_02_Desc",
+          "SourceString": "便宜好用的仪器组，很适合新手使用。",
+          "LocalizedString": "便宜好用的仪器组，很适合新手使用。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel1.YH_UI_Auction_package_panel1",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_RarityNum_1",
+          "Item_RarityAveragePrice_1",
+          "Item_RarityGridNum_1",
+          "Item_RarityAllPrice_1"
+        ]
+      },
+      "Package_green_01": {
+        "GroupId": "Package_green_01",
+        "Price": 5000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Green_01_Name",
+          "SourceString": "中级泛用仪器组",
+          "LocalizedString": "中级泛用仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Green_01_Desc",
+          "SourceString": "性价比较高的仪器组，可以提供不错的帮助。",
+          "LocalizedString": "性价比较高的仪器组，可以提供不错的帮助。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel2.YH_UI_Auction_package_panel2",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_Rarity_2",
+          "Item_OutLine_2",
+          "Item_Inspection_2",
+          "Item_RarityAveragePrice_2"
+        ]
+      },
+      "Package_green_02": {
+        "GroupId": "Package_green_02",
+        "Price": 5000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Green_02_Name",
+          "SourceString": "中级价值仪器组",
+          "LocalizedString": "中级价值仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Green_02_Desc",
+          "SourceString": "性价比较高的仪器组，可以提供不错的帮助。",
+          "LocalizedString": "性价比较高的仪器组，可以提供不错的帮助。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel2.YH_UI_Auction_package_panel2",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_Rarity_2",
+          "Item_OutLine_2",
+          "Item_Inspection_2",
+          "Item_RarityAllPrice_3"
+        ]
+      },
+      "Package_green_03": {
+        "GroupId": "Package_green_03",
+        "Price": 5000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Green_03_Name",
+          "SourceString": "中级数量仪器组",
+          "LocalizedString": "中级数量仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Green_03_Desc",
+          "SourceString": "性价比较高的仪器组，可以提供不错的帮助。",
+          "LocalizedString": "性价比较高的仪器组，可以提供不错的帮助。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel2.YH_UI_Auction_package_panel2",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_Rarity_2",
+          "Item_OutLine_2",
+          "Item_Inspection_2",
+          "Item_RarityNum_2"
+        ]
+      },
+      "Package_blue_01": {
+        "GroupId": "Package_blue_01",
+        "Price": 10000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_01_Name",
+          "SourceString": "古董仪器组",
+          "LocalizedString": "古董仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_01_Desc",
+          "SourceString": "特供古董类藏品使用的仪器组，特殊场合使用会有相当不错的效果。",
+          "LocalizedString": "特供古董类藏品使用的仪器组，特殊场合使用会有相当不错的效果。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel3.YH_UI_Auction_package_panel3",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_KindInspection_1",
+          "Item_Rarity_3",
+          "Item_OutLine_3",
+          "Item_Inspection_3",
+          "Item_RarityAveragePrice_3"
+        ]
+      },
+      "Package_blue_02": {
+        "GroupId": "Package_blue_02",
+        "Price": 10000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_02_Name",
+          "SourceString": "宝石仪器组",
+          "LocalizedString": "宝石仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_02_Desc",
+          "SourceString": "特供宝石类藏品使用的仪器组，特殊场合使用会有相当不错的效果。",
+          "LocalizedString": "特供宝石类藏品使用的仪器组，特殊场合使用会有相当不错的效果。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel3.YH_UI_Auction_package_panel3",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_KindInspection_2",
+          "Item_Rarity_3",
+          "Item_OutLine_3",
+          "Item_Inspection_3",
+          "Item_RarityAveragePrice_3"
+        ]
+      },
+      "Package_blue_03": {
+        "GroupId": "Package_blue_03",
+        "Price": 10000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_03_Name",
+          "SourceString": "科技仪器组",
+          "LocalizedString": "科技仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_03_Desc",
+          "SourceString": "特供科技类藏品使用的仪器组，特殊场合使用会有相当不错的效果。",
+          "LocalizedString": "特供科技类藏品使用的仪器组，特殊场合使用会有相当不错的效果。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel3.YH_UI_Auction_package_panel3",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_KindInspection_3",
+          "Item_Rarity_3",
+          "Item_OutLine_3",
+          "Item_Inspection_3",
+          "Item_RarityAveragePrice_3"
+        ]
+      },
+      "Package_blue_04": {
+        "GroupId": "Package_blue_04",
+        "Price": 10000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_04_Name",
+          "SourceString": "食品仪器组",
+          "LocalizedString": "食品仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_04_Desc",
+          "SourceString": "特供食品类藏品使用的仪器组，特殊场合使用会有相当不错的效果。",
+          "LocalizedString": "特供食品类藏品使用的仪器组，特殊场合使用会有相当不错的效果。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel3.YH_UI_Auction_package_panel3",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_KindInspection_4",
+          "Item_Rarity_3",
+          "Item_OutLine_3",
+          "Item_Inspection_3",
+          "Item_RarityAveragePrice_3"
+        ]
+      },
+      "Package_blue_05": {
+        "GroupId": "Package_blue_05",
+        "Price": 10000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_05_Name",
+          "SourceString": "日用仪器组",
+          "LocalizedString": "日用仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_05_Desc",
+          "SourceString": "特供日用品类藏品使用的仪器组，特殊场合使用会有相当不错的效果。",
+          "LocalizedString": "特供日用品类藏品使用的仪器组，特殊场合使用会有相当不错的效果。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel3.YH_UI_Auction_package_panel3",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_KindInspection_5",
+          "Item_Rarity_3",
+          "Item_OutLine_3",
+          "Item_Inspection_3",
+          "Item_RarityAveragePrice_3"
+        ]
+      },
+      "Package_blue_06": {
+        "GroupId": "Package_blue_06",
+        "Price": 10000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_06_Name",
+          "SourceString": "异象仪器组",
+          "LocalizedString": "异象仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_06_Desc",
+          "SourceString": "特供异象类藏品使用的仪器组，特殊场合使用会有相当不错的效果。",
+          "LocalizedString": "特供异象类藏品使用的仪器组，特殊场合使用会有相当不错的效果。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel3.YH_UI_Auction_package_panel3",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_KindInspection_6",
+          "Item_Rarity_3",
+          "Item_OutLine_3",
+          "Item_Inspection_3",
+          "Item_RarityAveragePrice_3"
+        ]
+      },
+      "Package_blue_07": {
+        "GroupId": "Package_blue_07",
+        "Price": 15000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_07_Name",
+          "SourceString": "进阶泛用仪器组",
+          "LocalizedString": "进阶泛用仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Blue_07_Desc",
+          "SourceString": "泛用性不错的仪器组，方便搜寻大型藏品。",
+          "LocalizedString": "泛用性不错的仪器组，方便搜寻大型藏品。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel3.YH_UI_Auction_package_panel3",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_Rarity_3",
+          "Item_OutLine_3",
+          "Item_Inspection_3",
+          "Item_HugeOutline",
+          "Item_RarityGridNum_3"
+        ]
+      },
+      "Package_purple_01": {
+        "GroupId": "Package_purple_01",
+        "Price": 50000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Purple_01_Name",
+          "SourceString": "高级泛用仪器组",
+          "LocalizedString": "高级泛用仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Purple_01_Desc",
+          "SourceString": "泛用性极佳的仪器组，助力了解藏品情报。",
+          "LocalizedString": "泛用性极佳的仪器组，助力了解藏品情报。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel4.YH_UI_Auction_package_panel4",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_Rarity_4",
+          "Item_OutLine_4",
+          "Item_Inspection_4",
+          "Item_RarityAllPrice_4",
+          "Item_RarityGridNum_4",
+          "Item_GridAveragePrice_2"
+        ]
+      },
+      "Package_purple_02": {
+        "GroupId": "Package_purple_02",
+        "Price": 50000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Purple_02_Name",
+          "SourceString": "高级品鉴仪器组",
+          "LocalizedString": "高级品鉴仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Purple_02_Dsec",
+          "SourceString": "特供大型藏品的仪器组，便于了解大型藏品的品质。",
+          "LocalizedString": "特供大型藏品的仪器组，便于了解大型藏品的品质。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel4.YH_UI_Auction_package_panel4",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_Rarity_4",
+          "Item_OutLine_4",
+          "Item_Inspection_4",
+          "Item_RarityNum_3",
+          "Item_RarityAveragePrice_4",
+          "Item_HugeRarity"
+        ]
+      },
+      "Package_orange_01": {
+        "GroupId": "Package_orange_01",
+        "Price": 100000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Orange_01_Name",
+          "SourceString": "超级品鉴仪器组",
+          "LocalizedString": "超级品鉴仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Orange_01_Desc",
+          "SourceString": "功能强大的仪器组，藏品情报一览无余。",
+          "LocalizedString": "功能强大的仪器组，藏品情报一览无余。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel5.YH_UI_Auction_package_panel5",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_HugeLook",
+          "Item_Rarity_5",
+          "Item_OutLine_5",
+          "Item_Inspection_5",
+          "Item_RarityNum_4"
+        ]
+      },
+      "Package_orange_02": {
+        "GroupId": "Package_orange_02",
+        "Price": 150000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Orange_02_Name",
+          "SourceString": "超级估值仪器组",
+          "LocalizedString": "超级估值仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Orange_02_Desc",
+          "SourceString": "功能强大的仪器组，便于了解大型藏品的价值。",
+          "LocalizedString": "功能强大的仪器组，便于了解大型藏品的价值。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel5.YH_UI_Auction_package_panel5",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_HugePrice",
+          "Item_Rarity_5",
+          "Item_OutLine_5",
+          "Item_Inspection_5",
+          "Item_RarityNum_4"
+        ]
+      },
+      "Package_orange_03": {
+        "GroupId": "Package_orange_03",
+        "Price": 200000,
+        "GroupName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Orange_03_Name",
+          "SourceString": "至尊仪器组",
+          "LocalizedString": "至尊仪器组"
+        },
+        "GroupDesc": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Package_Orange_03_Desc",
+          "SourceString": "效果卓越的仪器组，可以直接展示一件最高品质的藏品。",
+          "LocalizedString": "效果卓越的仪器组，可以直接展示一件最高品质的藏品。"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Bid/YH_UI_Auction_package_panel5.YH_UI_Auction_package_panel5",
+          "SubPathString": ""
+        },
+        "ItemArray": [
+          "Item_BestInspection",
+          "Item_Rarity_5",
+          "Item_OutLine_5",
+          "Item_Inspection_5",
+          "Item_GridAveragePrice_4"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,23 @@
+services:
+  gavel-room:
+    build: .
+    container_name: gavel-room
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18002:18002"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      PORT: "18002"
+      GAVEL_LLM_PROVIDER: "${GAVEL_LLM_PROVIDER:-DeepSeek}"
+      GAVEL_LLM_BASE_URL: "${GAVEL_LLM_BASE_URL:-https://api.deepseek.com}"
+      GAVEL_LLM_API_KEY: "${GAVEL_LLM_API_KEY:-}"
+      GAVEL_LLM_MODEL: "${GAVEL_LLM_MODEL:-deepseek-flash}"
+      GAVEL_LLM_CLIENT_TYPE: "${GAVEL_LLM_CLIENT_TYPE:-openai_responses}"
+      GAVEL_LLM_TIMEOUT_MS: "${GAVEL_LLM_TIMEOUT_MS:-8000}"
+      GAVEL_DATA_DIR: /app/data
+      GAVEL_LOG_DIR: /app/logs
+      GAVEL_LOG_RETENTION_MS: "86400000"
+      GAVEL_ADMIN_COOKIE_SECURE: "1"
+      GAVEL_SELF_RESTART: "1"

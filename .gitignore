@@ -1,0 +1,71 @@
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+.ssh/
+codex_server_check
+known_hosts
+server_public_key.pub
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+signing/
+local.properties
+credentials.txt
+
+# Dependencies and local tools
+**/node_modules/
+tools/
+.tmp-*/
+*.local
+
+# Android has its own private repository
+gavel-android/
+
+# Build outputs and packages
+**/dist/
+**/dist-*/
+*.tar.gz
+*.zip
+*.7z
+*.apk
+!instant-auction/public/app/pmq-1.0.1.apk
+
+# Runtime data and logs
+gavel-server/data/
+gavel-server/logs/
+gavel-server/tmp-data*/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+*.ndjson
+*.ndjson.gz
+__pycache__/
+*.py[cod]
+
+# Automated test output and browser profiles
+e2e/
+verify-ui/profile-*/
+verify-ui/*.png
+verify-ui/report.json
+
+# Large research captures not needed for source builds
+analysis/web-refs/
+
+# Temporary root artifacts
+tmp-index.html
+tmp-prod.js
+.tmp-intel-check.bin
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+*.suo
+*.sw?
