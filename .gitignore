@@ -22,8 +22,12 @@ tools/
 .tmp-*/
 *.local
 
-# Android has its own private repository
+# Android has its own repository
 gavel-android/
+
+# Local-only internal documents and source records
+/*.md
+/数据记录/
 
 # Build outputs and packages
 **/dist/
