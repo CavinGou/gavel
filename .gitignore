@@ -27,6 +27,7 @@ gavel-android/
 
 # Local-only internal documents and source records
 /*.md
+!/README.md
 /数据记录/
 
 # Build outputs and packages
