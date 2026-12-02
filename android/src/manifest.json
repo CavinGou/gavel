@@ -1,0 +1,79 @@
+{
+    "name" : "即刻落槌",
+    "appid" : "__UNI__E61B501",
+    "description" : "即刻落槌 Android 直装版",
+    "versionName" : "1.0.1",
+    "versionCode" : 2,
+    "transformPx" : false,
+    /* 5+App特有相关 */
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "screenOrientation" : [ "landscape-primary", "landscape-secondary" ],
+        "statusbar" : {
+            "immersed" : true,
+            "style" : "light",
+            "background" : "#0d0b14"
+        },
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        /* 模块配置 */
+        "modules" : {},
+        /* 应用发布信息 */
+        "distribute" : {
+            /* android打包配置 */
+            "android" : {
+                "packagename" : "top.cavingou.pmq",
+                "minSdkVersion" : 26,
+                "targetSdkVersion" : 35,
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>"
+                ]
+            },
+            "icons" : {
+                "android" : {
+                    "hdpi" : "static/icons/icon-72.png",
+                    "xhdpi" : "static/icons/icon-96.png",
+                    "xxhdpi" : "static/icons/icon-144.png",
+                    "xxxhdpi" : "static/icons/icon-192.png"
+                }
+            },
+            /* ios打包配置 */
+            "ios" : {
+                "dSYMs" : false
+            },
+            /* SDK配置 */
+            "sdkConfigs" : {}
+        }
+    },
+    /* 快应用特有相关 */
+    "quickapp" : {},
+    /* 小程序特有相关 */
+    "mp-weixin" : {
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true
+    },
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "vueVersion" : "3"
+}

@@ -22,9 +22,6 @@ tools/
 .tmp-*/
 *.local
 
-# Android has its own repository
-android/
-
 # Local-only internal documents and source records
 /*.md
 !/README.md

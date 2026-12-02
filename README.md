@@ -6,7 +6,7 @@
 
 - `web/`：玩家端与管理后台
 - `backend/`：WebSocket 服务、SQLite、AI 玩家和审计日志
-- [android](https://github.com/CavinGou/gavel-android)：Android 直装版 uni-app 壳（独立公开仓库）
+- `android/`：Android 直装版 uni-app 壳
 - `local-test/`：服务端回归测试
 - `verify-ui/`：浏览器端自动化验收脚本
 - `ops/`：Nginx 与部署配置
@@ -35,6 +35,16 @@ cd web
 npm run build -- --base=/ --outDir dist-pmq --emptyOutDir
 npm run build:admin
 ```
+
+Android 壳的 H5 预览构建：
+
+```powershell
+cd android
+npm install
+npm run build:h5
+```
+
+正式 APK 使用 HBuilderX 云打包，具体流程见 `android/README.md`。
 
 ## 验证
 
