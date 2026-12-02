@@ -29,6 +29,7 @@ gavel-android/
 /*.md
 !/README.md
 /数据记录/
+/analysis/
 
 # Build outputs and packages
 **/dist/

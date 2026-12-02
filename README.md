@@ -1,13 +1,12 @@
 # 即刻落槌
 
-《异环》「即刻落槌」玩法的 Web 复刻与多人竞拍服务，包含 Vue 3 玩家端、独立管理后台、Node.js WebSocket 服务端、SQLite 数据层和 uni-app Android 壳。
+《异环》「即刻落槌」玩法与多人竞拍服务，包含 Vue 3 玩家端、独立管理后台、Node.js WebSocket 服务端、SQLite 数据层和 uni-app Android 壳。
 
 ## 目录
 
 - `instant-auction/`：玩家端与管理后台
 - `gavel-server/`：WebSocket 服务、SQLite、AI 玩家和审计日志
 - [gavel-android](https://github.com/CavinGou/gavel-android)：Android 直装版 uni-app 壳（独立公开仓库）
-- `analysis/`：官方数据整理、素材映射和校验脚本
 - `local-test/`：服务端回归测试
 - `verify-ui/`：浏览器端自动化验收脚本
 - `ops/`：Nginx 与部署配置
