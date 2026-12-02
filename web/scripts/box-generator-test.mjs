@@ -11,7 +11,7 @@
  *   4) 输出「生成 vs 真实」对比表与失败项，任一检查失败 → exit code 1。
  *
  * 运行：
- *   cd instant-auction && node scripts/box-generator-test.mjs
+ *   cd web && node scripts/box-generator-test.mjs
  *   （可选）node scripts/box-generator-test.mjs --samples=1000 --seed-offset=1 --verbose
  *
  * 容差（SPEC-real-rebuild 3.1 / 验收标准）：

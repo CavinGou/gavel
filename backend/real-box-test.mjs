@@ -2,7 +2,7 @@
 /**
  * 后端真实箱子生成器校准测试（阶段 C / task-12）
  * ------------------------------------------------------------------
- * 运行：cd gavel-server && node real-box-test.mjs
+ * 运行：cd backend && node real-box-test.mjs
  * 依赖：零第三方依赖（只用 node:fs / node:zlib / node:path / node:url，不需要 ws）。
  *
  * 做法：

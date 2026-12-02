@@ -23,7 +23,7 @@ tools/
 *.local
 
 # Android has its own repository
-gavel-android/
+android/
 
 # Local-only internal documents and source records
 /*.md
@@ -38,12 +38,12 @@ gavel-android/
 *.zip
 *.7z
 *.apk
-!instant-auction/public/app/pmq-1.0.1.apk
+!web/public/app/pmq-1.0.1.apk
 
 # Runtime data and logs
-gavel-server/data/
-gavel-server/logs/
-gavel-server/tmp-data*/
+backend/data/
+backend/logs/
+backend/tmp-data*/
 *.db
 *.db-shm
 *.db-wal

@@ -19,7 +19,7 @@ import { setTimeout as delay } from 'node:timers/promises'
 const PROD = Boolean(process.env.WS_URL)
 const WS_URL = process.env.WS_URL || 'ws://127.0.0.1:18998/gavel-ws'
 const PORT = 18998
-const SERVER_DIR = new URL('../gavel-server/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const SERVER_DIR = new URL('../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const DATA_DIR = `${SERVER_DIR}tmp-data-round6/`
 
 const results = []

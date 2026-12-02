@@ -1,7 +1,7 @@
 /**
  * 真实箱子生成器（阶段 C：后端多人房间使用）
  * ------------------------------------------------------------------
- * 本文件由前端已验证实现 `instant-auction/src/services/boxGenerator.ts` 移植而来，
+ * 本文件由前端已验证实现 `web/src/services/boxGenerator.ts` 移植而来，
  * 算法与校准数据完全一致（校准过程见 analysis/box-gen-report.md）：
  *   1) 箱型按会场 boxTypeDistribution 加权抽取，排除「（未选择）」并归一化；
  *   2) 件数 / 目标总格数共用同一 P10~P90 分位位置插值（复现真实「件数↔格数」相关性）；

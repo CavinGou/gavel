@@ -1,7 +1,7 @@
 /**
  * 后端揭示引擎（阶段 C2：多人房间的 42 件仪器 + 10 个角色技能）
  * ==================================================================
- * 本文件由前端已验证实现 `instant-auction/src/services/revealEngine.ts` 移植而来，
+ * 本文件由前端已验证实现 `web/src/services/revealEngine.ts` 移植而来，
  * 语义与前端保持一致（定向揭示 / 统计文字 / 鉴定=完整信息 / 无目标降级），
  * 但服务端 knowledge 与物品分离（每个座位一份 knowledge），因此接口改为：
  *
@@ -11,7 +11,7 @@
  *     -> { knowledge, memory, messages }
  *
  * 物品形如 `{ uid, def: { quality, price, w, h, cells, category, name? }, x?, y? }`
- * （`gavel-server/real-box.mjs` 生成、`server.mjs` 房间内保存的形状）。
+ * （`backend/real-box.mjs` 生成、`server.mjs` 房间内保存的形状）。
  * knowledge / memory 都是纯对象，函数返回新对象、不修改入参；rng 可注入（测试复现）。
  *
  * 语义要点（与前端 revealEngine.ts 一致）：

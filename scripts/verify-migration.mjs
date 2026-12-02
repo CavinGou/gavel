@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 
-const dataDir = process.argv[2] || process.env.GAVEL_DATA_DIR || './gavel-server/data'
+const dataDir = process.argv[2] || process.env.GAVEL_DATA_DIR || './backend/data'
 const accountFile = join(dataDir, 'accounts.json')
 const profileFile = join(dataDir, 'players.json')
 const databaseFile = join(dataDir, 'gavel.db')

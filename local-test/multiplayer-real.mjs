@@ -10,7 +10,7 @@ import { DatabaseSync } from 'node:sqlite'
 const PORT = 18002
 const PROD = Boolean(process.env.WS_URL)
 const WS_URL = process.env.WS_URL || `ws://127.0.0.1:${PORT}/gavel-ws`
-const SERVER_DIR = new URL('../gavel-server/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const SERVER_DIR = new URL('../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const DATA_DIR = `${SERVER_DIR}tmp-data-mp/`
 
 const results = []

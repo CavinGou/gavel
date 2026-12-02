@@ -11,7 +11,7 @@
  * 把 src/services/auctionEngine.ts 与 src/stores/auctionStore.ts 分别打包为
  * 临时 ESM 后导入，构造 AuctionState 直接断言纯逻辑与 store 行为。
  *
- * 运行：node scripts/round6-eligibility-test.mjs   （在 instant-auction/ 下或任意目录均可）
+ * 运行：node scripts/round6-eligibility-test.mjs   （在 web/ 下或任意目录均可）
  */
 import { mkdir, rm, writeFile } from 'node:fs/promises'
 import path from 'node:path'

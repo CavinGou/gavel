@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-p = Path(r"D:\workspace\gavel\instant-auction\src\data\realGameData.ts").read_text(encoding="utf-8")
+p = Path(r"D:\workspace\gavel\web\src\data\realGameData.ts").read_text(encoding="utf-8")
 i = p.index('"INSTRUMENT_GROUPS"')
 start = p.index("[", i)
 end = p.index("],", start) + 1
@@ -10,7 +10,7 @@ for g in data:
     print(f'{g["name"]}\t{g["price"]}\t{g["count"]}')
 
 print("--- server ---")
-s = Path(r"D:\workspace\gavel\gavel-server\real-game-data.mjs").read_text(encoding="utf-8")
+s = Path(r"D:\workspace\gavel\backend\real-game-data.mjs").read_text(encoding="utf-8")
 i = s.index('"INSTRUMENT_GROUPS"')
 start = s.index("[", i)
 end = s.index("]", start) + 1

@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs'
-import REAL_GAME_DATA from '../gavel-server/real-game-data.mjs'
+import REAL_GAME_DATA from '../backend/real-game-data.mjs'
 
 function readDataTable(path) {
   const payload = JSON.parse(readFileSync(path, 'utf8'))

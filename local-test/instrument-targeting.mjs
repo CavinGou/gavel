@@ -1,8 +1,8 @@
-import { createServer } from '../instant-auction/node_modules/vite/dist/node/index.js'
-import { applyInstrumentToKnowledge } from '../gavel-server/real-reveal.mjs'
-import REAL from '../gavel-server/real-game-data.mjs'
+import { createServer } from '../web/node_modules/vite/dist/node/index.js'
+import { applyInstrumentToKnowledge } from '../backend/real-reveal.mjs'
+import REAL from '../backend/real-game-data.mjs'
 
-const root = new URL('../instant-auction/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const root = new URL('../web/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const server = await createServer({
   root,
   appType: 'custom',

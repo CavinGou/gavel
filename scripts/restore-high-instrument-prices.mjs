@@ -1,6 +1,6 @@
 import fs from "node:fs";
 
-const file = "gavel-server/real-game-data.mjs";
+const file = "backend/real-game-data.mjs";
 const updates = {
   "初级泛用仪器组": 2000,
   "高级泛用仪器组": 50000,

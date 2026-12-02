@@ -1,5 +1,5 @@
 // Local integration test for gavel room persistence (no LLM, no network).
-// - starts gavel-server/server.mjs on PORT 18999 with GAVEL_DATA_DIR=./tmp-data
+// - starts backend/server.mjs on PORT 18999 with GAVEL_DATA_DIR=./tmp-data
 // - game 1: one human creates a room, starts it (AI fills 3 seats), bids minimum each
 //   round so rounds resolve immediately; asserts settlement + profile + players.json
 // - game 2: human wins with a large round-1 bid; asserts winner profit/items
@@ -10,8 +10,8 @@ import { existsSync, readFileSync, rmSync } from 'node:fs'
 import { setTimeout as delay } from 'node:timers/promises'
 
 const PORT = 18999
-const DATA_DIR = new URL('../gavel-server/tmp-data/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
-const SERVER_DIR = new URL('../gavel-server/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const DATA_DIR = new URL('../backend/tmp-data/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const SERVER_DIR = new URL('../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const SERVER = `${SERVER_DIR}server.mjs`
 rmSync(DATA_DIR, { recursive: true, force: true })
 

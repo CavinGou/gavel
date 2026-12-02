@@ -2,7 +2,7 @@ import { createServer } from 'node:http'
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import REAL from '../gavel-server/real-game-data.mjs'
+import REAL from '../backend/real-game-data.mjs'
 import {
   applyAIBidPressure,
   chooseAIInstrument,
@@ -14,7 +14,7 @@ import {
   qualityMarkerShapes,
   summarizeAIValuation,
   venueAnchorForRound,
-} from '../gavel-server/ai-player.mjs'
+} from '../backend/ai-player.mjs'
 
 const results = []
 function check(id, ok, detail = '') {

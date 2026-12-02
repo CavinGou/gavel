@@ -10,7 +10,7 @@ const BASE = process.env.BASE_URL || 'http://127.0.0.1:4173/gavel/'
 const ORIGIN = new URL(BASE).origin
 const OUT = new URL('.', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const PROFILE = `${OUT}profile-pwa-${Date.now()}`
-const SW_SOURCE = readFileSync(new URL('../instant-auction/public/sw.js', import.meta.url), 'utf8')
+const SW_SOURCE = readFileSync(new URL('../web/public/sw.js', import.meta.url), 'utf8')
 const APP_VERSION = SW_SOURCE.match(/const APP_VERSION = '([^']+)'/)?.[1]
 if (!APP_VERSION) throw new Error('cannot read APP_VERSION from sw.js')
 mkdirSync(OUT, { recursive: true })

@@ -4,9 +4,9 @@
 
 ## 目录
 
-- `instant-auction/`：玩家端与管理后台
-- `gavel-server/`：WebSocket 服务、SQLite、AI 玩家和审计日志
-- [gavel-android](https://github.com/CavinGou/gavel-android)：Android 直装版 uni-app 壳（独立公开仓库）
+- `web/`：玩家端与管理后台
+- `backend/`：WebSocket 服务、SQLite、AI 玩家和审计日志
+- [android](https://github.com/CavinGou/gavel-android)：Android 直装版 uni-app 壳（独立公开仓库）
 - `local-test/`：服务端回归测试
 - `verify-ui/`：浏览器端自动化验收脚本
 - `ops/`：Nginx 与部署配置
@@ -14,13 +14,13 @@
 ## 本地启动
 
 ```powershell
-cd instant-auction
+cd web
 npm install
 npm run dev
 ```
 
 ```powershell
-cd gavel-server
+cd backend
 Copy-Item .env.example .env
 npm install
 node server.mjs
@@ -31,7 +31,7 @@ node server.mjs
 ## 构建
 
 ```powershell
-cd instant-auction
+cd web
 npm run build -- --base=/ --outDir dist-pmq --emptyOutDir
 npm run build:admin
 ```
@@ -41,5 +41,5 @@ npm run build:admin
 ```powershell
 node local-test/admin-api.mjs
 node local-test/multiplayer-real.mjs
-node instant-auction/scripts/reveal-engine-test.mjs
+node web/scripts/reveal-engine-test.mjs
 ```

@@ -1,4 +1,4 @@
-import REAL_GAME_DATA from '../gavel-server/real-game-data.mjs'
+import REAL_GAME_DATA from '../backend/real-game-data.mjs'
 
 REAL_GAME_DATA.ITEMS.push({
   id: 'item-new-custom-test',
@@ -13,7 +13,7 @@ REAL_GAME_DATA.ITEMS.push({
   enabled: true,
 })
 
-const { generateRealBox, validateRealBox } = await import('../gavel-server/real-box.mjs')
+const { generateRealBox, validateRealBox } = await import('../backend/real-box.mjs')
 
 function seededRandom(seed) {
   let state = seed >>> 0
