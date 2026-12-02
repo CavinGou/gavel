@@ -2,7 +2,7 @@
  * 真实箱子生成器（阶段 C：后端多人房间使用）
  * ------------------------------------------------------------------
  * 本文件由前端已验证实现 `web/src/services/boxGenerator.ts` 移植而来，
- * 算法与校准数据完全一致（校准过程见 analysis/box-gen-report.md）：
+ * 算法与校准数据完全一致（校准过程见 .local/analysis/box-gen-report.md）：
  *   1) 箱型按会场 boxTypeDistribution 加权抽取，排除「（未选择）」并归一化；
  *   2) 件数 / 目标总格数共用同一 P10~P90 分位位置插值（复现真实「件数↔格数」相关性）；
  *   3) 品质按箱型 colorRatios 抽取（特殊红色使用真实极小概率）；
@@ -13,7 +13,7 @@
  *   7) 特殊规则按真实出现率：天黑了 / 闪耀之心 / 紫翻倍 / 金翻倍（紫金互斥）；
  *      闪耀之心 = 所有 1x1 物品品类改为「宝石」（品质不变）；天黑了仅记录标记。
  *
- * 校准来源：analysis/extracted/games-{shell,coral,pearl}.json.gz 共 2225 局真实对局记录
+ * 校准来源：.local/analysis/extracted/games-{shell,coral,pearl}.json.gz 共 2225 局真实对局记录
  *   （其中 2020 局含完整格子布局：海贝 360 / 珊瑚 364 / 真珠 1296）。
  * 依赖：零第三方依赖（Node >= 22，ESM）；真实数据来自 ./real-game-data.mjs。
  *

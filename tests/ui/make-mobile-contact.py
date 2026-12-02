@@ -1,7 +1,7 @@
 from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
 
-base = Path(r"D:\workspace\gavel\verify-ui")
+base = Path(r"D:\workspace\gavel\tests\ui")
 shots = [
     ("mobile-home.png", "1. 主页 / 账号"),
     ("mobile-book.png", "2. 藏品图鉴"),

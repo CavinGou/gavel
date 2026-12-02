@@ -7,7 +7,7 @@
  *
  * 做法：
  *   1) 每个会场用固定种子生成 200 箱（统计分析用）；
- *   2) 直接读取 ../analysis/extracted/games-{venue}.json.gz 真实对局记录，计算真实统计
+ *   2) 直接读取 ../.local/analysis/extracted/games-{venue}.json.gz 真实对局记录，计算真实统计
  *      （平均件数 / 格数 / 行数 / 六色比例 / 特殊规则率）；
  *   3) 另生成 50 箱做结构合法性校验（validateRealBox + 字段完整性 + 特殊规则一致性），
  *      并用同一种子重复生成 50 箱校验可复现；
@@ -33,7 +33,7 @@ import {
 } from './real-box.mjs'
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url))
-const REAL_RECORD_DIR = path.resolve(ROOT, '..', 'analysis', 'extracted')
+const REAL_RECORD_DIR = path.resolve(ROOT, '..', '.local', 'analysis', 'extracted')
 const VENUES = [
   { key: 'shell', label: '海贝场（低级）' },
   { key: 'coral', label: '珊瑚场（中级）' },
@@ -521,7 +521,7 @@ function runVenue(venue, venueIndex) {
 function main() {
   console.log('后端真实箱子生成器校准测试（真实对局记录 vs 生成样本）')
   console.log(
-    `样本：每会场 ${SAMPLE_SIZE} 箱（结构校验另 ${STRUCTURE_SAMPLE} 箱）；真实记录：../analysis/extracted/games-*.json.gz`,
+    `样本：每会场 ${SAMPLE_SIZE} 箱（结构校验另 ${STRUCTURE_SAMPLE} 箱）；真实记录：../.local/analysis/extracted/games-*.json.gz`,
   )
   console.log(
     `网格：${BOX_COLUMNS}×${BOX_MAX_ROWS}；容差：件数/格数/行数 ±10%，六色比例 ±15%，特殊规则率 ±30%（稀有事件含统计下限）`,

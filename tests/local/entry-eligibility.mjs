@@ -6,7 +6,7 @@ import { setTimeout as delay } from 'node:timers/promises'
 import { DatabaseSync } from 'node:sqlite'
 
 const PORT = 18139
-const SERVER_DIR = new URL('../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const SERVER_DIR = new URL('../../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const DATA_DIR = mkdtempSync(join(tmpdir(), 'gavel-entry-eligibility-'))
 const results = []
 let host

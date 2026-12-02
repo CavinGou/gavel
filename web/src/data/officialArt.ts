@@ -1,6 +1,6 @@
 // 官方 UI 素材映射（自动生成，勿手改）
 // 来源：NTE 官方资源（UI/Bid/MainBGImage、UI_Icon/AvatarImage、UI/Bid/ItemIcon），已转 1600/608/200/100 WebP。
-// 生成脚本：analysis/build_official_art.py
+// 生成脚本：.local/analysis/build_official_art.py
 import realGameData from './realGameData'
 
 export const HOME_BG_FILE = 'images/bg-main.webp'

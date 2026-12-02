@@ -4,14 +4,14 @@
 //   round so rounds resolve immediately; asserts settlement + profile + players.json
 // - game 2: human wins with a large round-1 bid; asserts winner profit/items
 // - restarts the server process and asserts the profile survives
-// Usage: node local-test/persist-test-v2.mjs
+// Usage: node tests/local/persist-test-v2.mjs
 import { spawn } from 'node:child_process'
 import { existsSync, readFileSync, rmSync } from 'node:fs'
 import { setTimeout as delay } from 'node:timers/promises'
 
 const PORT = 18999
-const DATA_DIR = new URL('../backend/tmp-data/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
-const SERVER_DIR = new URL('../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const DATA_DIR = new URL('../../backend/tmp-data/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const SERVER_DIR = new URL('../../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const SERVER = `${SERVER_DIR}server.mjs`
 rmSync(DATA_DIR, { recursive: true, force: true })
 

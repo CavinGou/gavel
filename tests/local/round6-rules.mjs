@@ -10,8 +10,8 @@
 //              room 1: A and B both bid their floor -> tie -> flop
 //              room 2: A bids floor, B bids floor+50k -> B wins
 //
-// Usage: node local-test/round6-rules.mjs                                       (local server)
-//        WS_URL=wss://maibot.cavingou.top/gavel-ws node local-test/round6-rules.mjs  (production)
+// Usage: node tests/local/round6-rules.mjs                                       (local server)
+//        WS_URL=wss://maibot.cavingou.top/gavel-ws node tests/local/round6-rules.mjs  (production)
 import { spawn } from 'node:child_process'
 import { rmSync } from 'node:fs'
 import { setTimeout as delay } from 'node:timers/promises'
@@ -19,7 +19,7 @@ import { setTimeout as delay } from 'node:timers/promises'
 const PROD = Boolean(process.env.WS_URL)
 const WS_URL = process.env.WS_URL || 'ws://127.0.0.1:18998/gavel-ws'
 const PORT = 18998
-const SERVER_DIR = new URL('../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const SERVER_DIR = new URL('../../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const DATA_DIR = `${SERVER_DIR}tmp-data-round6/`
 
 const results = []

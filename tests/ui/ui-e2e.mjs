@@ -2,7 +2,7 @@
 // - 390x844 mobile viewport, fresh localStorage
 // - create room via UI, start game (AI fills), bid/confirm each round until finished
 // - verify settlement panel appears, then verify local save was updated idempotently
-// Usage: node verify-ui/ui-e2e.mjs
+// Usage: node tests/ui/ui-e2e.mjs
 import { spawn } from 'node:child_process'
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { setTimeout as delay } from 'node:timers/promises'

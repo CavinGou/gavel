@@ -10,7 +10,7 @@
  *   6) 特殊规则按真实出现率抽取：天黑了 / 闪耀之心 / 紫翻倍 / 金翻倍；
  *      闪耀之心 = 所有 1x1 物品品类改为「宝石」（品质不变）；天黑了仅记录标记。
  *
- * 校准来源：`analysis/extracted/games-{shell,coral,pearl}.json.gz` 中 2225 局真实记录
+ * 校准来源：`.local/analysis/extracted/games-{shell,coral,pearl}.json.gz` 中 2225 局真实记录
  *   （其中 2020 局含完整格子布局，海贝 360 / 珊瑚 364 / 真珠 1296）。
  *
  * 说明：

@@ -1,7 +1,7 @@
 // 官方藏品图标映射（自动生成，勿手改）
 // book：官方 SilhouetteIcon/256，供藏品图鉴使用。
 // grid：官方 CollectionIcon/Grids，供箱子、结算、仓库等格子藏品使用。
-// 生成脚本：analysis/build_item_icons.py
+// 生成脚本：.local/analysis/build_item_icons.py
 import realGameData from './realGameData'
 
 export const ITEM_BOOK_ICON_BY_ITEM_ID: Record<string, string> = {

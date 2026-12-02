@@ -1,7 +1,7 @@
 /**
  * 真实游戏数据（自动生成，勿手改）
- * 来源：数据记录/items.xlsx、仪器清单.xlsx、角色清单.xlsx、三个会场的完整对局记录
- * 生成脚本：analysis/build_game_data.py（中间产物 analysis/extracted/）
+ * 来源：.local/records/items.xlsx、仪器清单.xlsx、角色清单.xlsx、三个会场的完整对局记录
+ * 生成脚本：.local/analysis/build_game_data.py（中间产物 .local/analysis/extracted/）
  *
  * 说明：
  * - ITEMS：{len(items)} 件真实藏品（6 品质 + 特殊红色 / 6 品类 / 20 种尺寸 / 真实价格）

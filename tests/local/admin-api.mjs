@@ -3,11 +3,11 @@ import { existsSync, mkdtempSync, mkdirSync, rmSync, writeFileSync } from 'node:
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { setTimeout as delay } from 'node:timers/promises'
-import REAL_GAME_DATA from '../backend/real-game-data.mjs'
+import REAL_GAME_DATA from '../../backend/real-game-data.mjs'
 
 const PORT = 18131
 const BASE = `http://127.0.0.1:${PORT}`
-const SERVER_DIR = new URL('../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const SERVER_DIR = new URL('../../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const DATA_DIR = mkdtempSync(join(tmpdir(), 'gavel-admin-api-'))
 const LOG_DIR = join(DATA_DIR, 'logs')
 const PLAYER_ID = 'acc-admin-test-player'

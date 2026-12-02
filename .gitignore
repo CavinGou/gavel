@@ -16,17 +16,15 @@ signing/
 local.properties
 credentials.txt
 
-# Dependencies and local tools
+# Dependencies and local-only assets
 **/node_modules/
-tools/
+.local/
 .tmp-*/
 *.local
 
 # Local-only internal documents and source records
 /*.md
 !/README.md
-/数据记录/
-/analysis/
 
 # Build outputs and packages
 **/dist/
@@ -53,10 +51,9 @@ __pycache__/
 *.py[cod]
 
 # Automated test output and browser profiles
-e2e/
-verify-ui/profile-*/
-verify-ui/*.png
-verify-ui/report.json
+tests/ui/profile-*/
+tests/ui/*.png
+tests/ui/report.json
 
 # Large research captures not needed for source builds
 analysis/web-refs/

@@ -4,8 +4,8 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { setTimeout as delay } from 'node:timers/promises'
-import { createPasswordMaterial, createStorage } from '../backend/database.mjs'
-import REAL_GAME_DATA from '../backend/real-game-data.mjs'
+import { createPasswordMaterial, createStorage } from '../../backend/database.mjs'
+import REAL_GAME_DATA from '../../backend/real-game-data.mjs'
 
 const CHROME = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
 const APP_PORT = 4175
@@ -13,8 +13,8 @@ const ASSET_PORT = 4176
 const API_PORT = 18132
 const DEBUG_PORT = 9368
 const BASE = `http://127.0.0.1:${APP_PORT}/admin/admin.html`
-const SERVER_DIR = new URL('../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
-const APP_DIR = new URL('../web/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const SERVER_DIR = new URL('../../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const APP_DIR = new URL('../../web/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const OUT = new URL('.', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const TEST_IMAGE = join(APP_DIR, 'public', 'icons', 'pwa-192.png')
 const DATA_DIR = mkdtempSync(join(tmpdir(), 'gavel-admin-ui-'))

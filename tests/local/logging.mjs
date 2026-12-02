@@ -9,7 +9,7 @@ import {
 } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { basename, join } from 'node:path'
-import { createAuditLogger } from '../backend/logger.mjs'
+import { createAuditLogger } from '../../backend/logger.mjs'
 
 const results = []
 function check(id, ok, detail = '') {

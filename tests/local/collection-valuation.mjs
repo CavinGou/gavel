@@ -1,6 +1,6 @@
-import { createServer } from '../web/node_modules/vite/dist/node/index.js'
+import { createServer } from '../../web/node_modules/vite/dist/node/index.js'
 
-const root = new URL('../web/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const root = new URL('../../web/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const server = await createServer({
   root,
   appType: 'custom',

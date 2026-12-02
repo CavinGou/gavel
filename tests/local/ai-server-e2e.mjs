@@ -6,7 +6,7 @@ import { setTimeout as delay } from 'node:timers/promises'
 import { gunzipSync } from 'node:zlib'
 
 const PORT = 18123
-const SERVER_DIR = new URL('../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const SERVER_DIR = new URL('../../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const DATA_DIR = join(SERVER_DIR, 'tmp-data-ai-e2e')
 const LOG_DIR = join(SERVER_DIR, 'tmp-logs-ai-e2e')
 

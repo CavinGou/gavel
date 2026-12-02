@@ -6,7 +6,7 @@
  *   1) 用项目自带的 rolldown（vite 8 的打包器，无 esbuild）把
  *      `src/services/boxGenerator.ts` + 依赖的 `realGameData.ts` 打成临时 ESM 后 import；
  *   2) 每个会场用固定种子生成 300 个箱子；
- *   3) 直接读取 `../analysis/extracted/games-{venue}.json.gz` 里的真实对局记录，
+ *   3) 直接读取 `.local/analysis/extracted/games-{venue}.json.gz` 里的真实对局记录，
  *      计算真实统计（件数 / 格数 / 行数 / 六色比例 / 特殊规则率）；
  *   4) 输出「生成 vs 真实」对比表与失败项，任一检查失败 → exit code 1。
  *
@@ -39,7 +39,7 @@ const VENUES = [
   { key: 'coral', label: '珊瑚场（中级）' },
   { key: 'pearl', label: '真珠场（高级）' },
 ]
-const REAL_RECORD_DIR = path.resolve(ROOT, '..', 'analysis', 'extracted')
+const REAL_RECORD_DIR = path.resolve(ROOT, '..', '.local', 'analysis', 'extracted')
 
 const args = new Map(
   process.argv.slice(2).map((raw) => {
@@ -391,7 +391,7 @@ function printCountCheck(check) {
 async function main() {
   console.log('箱子生成器统计校准测试（真实对局记录 vs 生成样本）')
   console.log(
-    `样本：每会场 ${SAMPLE_SIZE} 箱；真实记录：analysis/extracted/games-*.json.gz；输出容差 ±10% / ±15% / ±30%`,
+    `样本：每会场 ${SAMPLE_SIZE} 箱；真实记录：.local/analysis/extracted/games-*.json.gz；输出容差 ±10% / ±15% / ±30%`,
   )
   console.log('')
 

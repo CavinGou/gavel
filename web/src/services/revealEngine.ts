@@ -7,7 +7,7 @@
  *
  * 数据来源：
  *  - 拍卖师情报类型频率：realGameData.VENUES[*].clueKinds（真实对局统计，含 other 噪声类型，已剔除）；
- *  - 情报/仪器/技能文案格式：analysis/extracted/games-*.json.gz 中 clues[].raw 与角色/仪器清单原文；
+ *  - 情报/仪器/技能文案格式：.local/analysis/extracted/games-*.json.gz 中 clues[].raw 与角色/仪器清单原文；
  *  - 42 件仪器效果与角色技能结构化字段：realGameData.INSTRUMENTS / CHARACTERS。
  */
 import { realGameData } from '../data/realGameData'
@@ -95,7 +95,7 @@ const QUALITY_BY_KEY = new Map<RealQuality, (typeof QUALITY_META)[number]>(
   QUALITY_META.map((meta) => [meta.key, meta]),
 )
 const ALL_QUALITIES: RealQuality[] = QUALITY_META.map((meta) => meta.key)
-/** 真实记录里 color_* 情报只出现蓝/紫/金三种品质（见 analysis/data-summary.md） */
+/** 真实记录里 color_* 情报只出现蓝/紫/金三种品质（见 .local/analysis/data-summary.md） */
 const COLOR_CLUE_QUALITIES: RealQuality[] = ['blue', 'purple', 'gold']
 
 export function getQualityLabel(quality: RealQuality): string {

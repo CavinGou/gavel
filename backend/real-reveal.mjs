@@ -25,7 +25,7 @@
  *       浔「时间长河」1~3 回合各展示 1 种未知类型的整类藏品轮廓。
  *
  * 数据来源：与前端 `realGameData.ts` 同源的 42 仪器 / 17 仪器组 / 10 角色结构化数据
- * （analysis/extracted/instruments.json、characters.json）。后端 `real-game-data.mjs`
+ * （.local/analysis/extracted/instruments.json、characters.json）。后端 `real-game-data.mjs`
  * 目前只包含物品/会场数据；若其中尚未包含 C2 数据，本模块会使用下面的同源兜底数据，
  * 并在模块加载时回填到 REAL_GAME_DATA（server.mjs 直接读取它的 CHARACTERS 等字段，
  * 因此无需改动 server.mjs 即可工作；一旦后端数据补齐，自动优先使用后端数据）。
@@ -52,7 +52,7 @@ import { REAL_GAME_DATA } from './real-game-data.mjs';
 /* 同源兜底数据（后端 real-game-data.mjs 尚未包含 C2 数据时使用）        */
 /* ------------------------------------------------------------------ */
 
-/** 42 件仪器（字段与 analysis/extracted/instruments.json 一致） */
+/** 42 件仪器（字段与 .local/analysis/extracted/instruments.json 一致） */
 const FALLBACK_INSTRUMENTS = [
     {
         "name": "微型品鉴仪器",

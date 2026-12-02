@@ -3,10 +3,10 @@ import { mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { setTimeout as delay } from 'node:timers/promises'
-import REAL from '../backend/real-game-data.mjs'
+import REAL from '../../backend/real-game-data.mjs'
 
 const PORT = 18124
-const SERVER_DIR = new URL('../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
+const SERVER_DIR = new URL('../../backend/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const DATA_DIR = mkdtempSync(join(tmpdir(), 'gavel-warehouse-sync-'))
 const LOG_DIR = join(DATA_DIR, 'logs')
 const server = spawn(process.execPath, [join(SERVER_DIR, 'server.mjs')], {

@@ -1,5 +1,5 @@
 // 真实数据版游戏配置（品质/品类/会场/经济规则）
-// 数据来源：realGameData.ts（由 数据记录/ 自动生成）
+// 数据来源：realGameData.ts（由 .local/records/ 自动生成）
 import realGameData from './realGameData'
 import type { RealGameData, RealQuality } from '../types-real'
 import type { VenueKey } from '../types-game'

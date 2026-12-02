@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs'
-import REAL_GAME_DATA from '../backend/real-game-data.mjs'
+import REAL_GAME_DATA from '../../backend/real-game-data.mjs'
 
 function readDataTable(path) {
   const payload = JSON.parse(readFileSync(path, 'utf8'))
@@ -10,8 +10,8 @@ function normalize(text) {
   return String(text || '').replace(/\r\n/g, '\n').trim()
 }
 
-const characterRows = readDataTable('analysis/nte/DT_BidKingCharacter.json')
-const instrumentRows = readDataTable('analysis/nte/DT_BidKingItem.json')
+const characterRows = readDataTable('.local/analysis/nte/DT_BidKingCharacter.json')
+const instrumentRows = readDataTable('.local/analysis/nte/DT_BidKingItem.json')
 
 const officialCharacters = new Map()
 for (const row of Object.values(characterRows)) {

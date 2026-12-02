@@ -2,7 +2,7 @@ import {
   EXHIBITION_CYCLE_MS,
   exhibitionCycleIncome,
   projectExhibitionIncome,
-} from '../web/src/utils/exhibitionIncome.ts'
+} from '../../web/src/utils/exhibitionIncome.ts'
 
 const results = []
 function check(id, ok, detail = '') {

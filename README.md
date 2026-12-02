@@ -7,9 +7,9 @@
 - `web/`：玩家端与管理后台
 - `backend/`：WebSocket 服务、SQLite、AI 玩家和审计日志
 - `android/`：Android 直装版 uni-app 壳
-- `local-test/`：服务端回归测试
-- `verify-ui/`：浏览器端自动化验收脚本
-- `ops/`：Nginx 与部署配置
+- `tests/local/`：服务端回归测试
+- `tests/ui/`：浏览器端自动化验收脚本
+- `deploy/`：Nginx 与部署配置
 
 ## 本地启动
 
@@ -49,7 +49,7 @@ npm run build:h5
 ## 验证
 
 ```powershell
-node local-test/admin-api.mjs
-node local-test/multiplayer-real.mjs
+node tests/local/admin-api.mjs
+node tests/local/multiplayer-real.mjs
 node web/scripts/reveal-engine-test.mjs
 ```
